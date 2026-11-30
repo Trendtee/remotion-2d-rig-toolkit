@@ -11,6 +11,9 @@ updates:
     groups:
       remotion:
         patterns: ["remotion", "@remotion/*"]
+      # react and react-dom must move together: react-dom pins react as an exact peer.
+      react:
+        patterns: ["react", "react-dom", "@types/react", "@types/react-dom"]
   - package-ecosystem: github-actions
     directory: /
     schedule:
