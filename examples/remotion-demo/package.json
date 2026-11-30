@@ -9,10 +9,10 @@
     "qc": "node --test qc/*.test.mjs"
   },
   "dependencies": {
-    "@remotion/cli": "4.0.546",
+    "@remotion/cli": "4.0.547",
     "react": "19.2.0",
     "react-dom": "19.2.0",
-    "remotion": "4.0.546",
+    "remotion": "4.0.547",
     "remotion-2d-rig-toolkit": "file:../.."
   },
   "devDependencies": {
